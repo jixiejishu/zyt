@@ -46,6 +46,18 @@
 
 
 
+
+    {"key": "红果短剧","name": "红果 • 短剧","type": 3,"api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/红果短剧.py","genre": "shortdrama"},
+    {"key": "drpy_js_360影视","name": "官源 • 360","type": 3,"api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/360影视.js"},
+    {"key": "drpy_js_百忙无果","name": "官源 • 芒果","type": 3,"api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/百忙无果.js"},
+    {"key": "drpy_js_腾云驾雾","name": "官源 • 腾讯","type": 3,"api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/腾云驾雾.js"},
+    {"key": "drpy_js_奇珍异兽","name": "官源 • 爱奇艺","type": 3,"api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/奇珍异兽.js"},
+    {"key": "drpy_js_优酷","name": "官源 • 优酷","type": 3,"api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/优酷.js"},
+
+
+
+
+
 //无忧本地包
        {
             "key": "无忧本地更新",
