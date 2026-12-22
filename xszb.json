@@ -33,17 +33,7 @@
 
 
 
-//无忧本地包
-       {
-            "key": "无忧本地更新",
-            "name": "📂无忧本地包┃更新",
-            "type": 3,
-            "api": "csp_Market",
-            "searchable": 0,
-            "changeable": 0,
-            "indexs": 0,
-            "ext": "https://www.now61.cn/f/0lvJUV/bdgx.txt"
-        },
+
         {
             "key": "豆瓣",
             "name": "豆瓣 • 首页",
